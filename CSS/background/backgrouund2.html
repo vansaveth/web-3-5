@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+   *{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+   }
+   .controll{
+    width: 350px;
+    height: 450 ;
+    background-color: blue;
+    margin: 500px auto;
+    padding: 60px 350px;
+    background-image: url("https://i.pinimg.com/736x/67/d3/2e/67d32e8da002d192743bd1997b859e37.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+   }
+   form{
+    width: 350px;
+    height: 450px;
+    backdrop-filter: blur(15px);
+    padding: 20px;
+    border-radius: 20px;
+    
+   
+   }
+   h4{
+    color:white;
+    text-align: center;
+   }
+   input{
+    width: 100%;
+    height: 25px;
+    padding: 8px 12px;
+    outline: none;
+    border-style: none;
+    background: transparent;
+    border: 1px solid rgb(0, 221, 255);
+    border-radius: 50px;
+    font-size: 12px;
+    box-sizing: border-box;
+    color: white;
+   }
+   select{
+    width: 100%;
+    height: 30px;
+    background-color: transparent;
+    border: 1px solid rgb(0, 221, 255) ;
+    border-radius: 50px;
+    color: white;
+   }
+   button{
+    width: 100%;
+    height: 30px;
+    margin-top: 20px;
+    background-color: rgba(0, 247, 8, 0.989);
+    color: white;
+    border-radius: 50px;
+     border: 1px solid rgb(0, 221, 255) ;
+   }
+</style>
+<body>
+    <div class="controll">
+        <form action="">
+        <h4>Add Student</h4>
+        <label for=""> Username</label><br><br>
+        <input type="text" placeholder="Enter username">
+        <hr color="black"><br>
+        <label for="">Email</label><br><br>
+        <input type="email" placeholder="Enter Email">
+        <hr color="black"><br>
+        <label for="">Password</label><br><br>
+        <input type="password" placeholder="Enter password">
+        <hr color="black"><br>
+        <label for="">phone Number</label><br><br>
+        <input type="number" placeholder="Enter Phone number">
+        <hr color="black"><br>
+        <label for="">Select</label><br>
+        <select name="" id="">
+            <option value="" >Male</option>
+            <option value="">Famale</option>
+            <option value="">Other</option>
+        </select>
+        <button>Add Student</button>
+     </form>
+    </div>
+
+</body>
+</html>
